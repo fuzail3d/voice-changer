@@ -1,7 +1,10 @@
 __pycache__/
+# created by setup.bat
+.venv/
 # PyInstaller output (5 GB with PyTorch)
 build/
 dist/
+release/
 # downloaded base models and voice models: large, and voice models aren't ours to redistribute
 models/
 Lilith/
