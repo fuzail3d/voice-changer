@@ -13,3 +13,6 @@ Lilith/
 settings.json
 settings.backup.json
 voicechanger.log
+
+# local backup of the repo's previous (solar) project
+*.bundle
