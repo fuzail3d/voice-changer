@@ -1,0 +1,15 @@
+__pycache__/
+# PyInstaller output (5 GB with PyTorch)
+build/
+dist/
+# downloaded base models and voice models: large, and voice models aren't ours to redistribute
+models/
+Lilith/
+*.pth
+*.index
+# archives and personal settings/logs
+*.rar
+*.zip
+settings.json
+settings.backup.json
+voicechanger.log

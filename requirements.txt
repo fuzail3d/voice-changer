@@ -1,0 +1,24 @@
+# Core app (effects, noise cancellation, GUI)
+sounddevice
+numpy
+scipy
+pedalboard
+pyrnnoise
+
+# AI voices (RVC). Install PyTorch with CUDA first, e.g.:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+# then: pip install infer-rvc-python --no-deps   (its pinned deps don't install on Windows/Python 3.11)
+faiss-cpu
+librosa
+praat-parselmouth
+pyworld
+soundfile
+soxr
+torchcrepe
+transformers
+typeguard
+ffmpeg-python
+tqdm
+
+# Building the .exe
+pyinstaller
